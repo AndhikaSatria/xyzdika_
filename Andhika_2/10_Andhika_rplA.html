@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog Blogan Saja</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script>
+    /* Fallback: jika gambar belum ada, tampilkan placeholder */
+    function imgFallback(img, label) {
+      img.onerror = null;
+      const avatar = img.classList.contains("rounded-circle");
+      img.src = "https://placehold.co/" + (avatar ? "120/120" : "640/380") + "/" + (avatar ? "0E2954" : "279EFF") + "/ffffff?text=" + encodeURIComponent(label || "Blog");
+    }
+  </script>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="topbar">
+    <div class="container">
+      <div class="row align-items-center gy-3">
+        <div class="col-lg-4 col-12 text-center text-lg-start">
+          <div class="social-icons d-flex align-items-center justify-content-center justify-content-lg-start">
+            <a href="https://x.com/DhuaDhikasyell" target="_blank" rel="noopener noreferrer" class="follow-btn"><i class="bi bi-twitter"></i> Follow</a>
+            <a href="https://youtube.com/@kaaaizenzenn?si=O4LfpJOlvLVtWnhv" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+<a href="https://www.facebook.com/share/1MWc6wV3DV/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+<a href="https://www.instagram.com/andhikasat_juli?avpt=MWJ3eHM3Y3k3cXdrNA==" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+<a href="https://wa.me/6285708120049" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-4 col-12 text-center">
+          <a class="brand text-decoration-none" href="#post-unggulan">
+            <svg width="52" height="34" viewBox="0 0 52 34" aria-hidden="true"><path d="M3 22 C 10 32, 16 30, 20 18 C 24 6, 28 4, 31 13 C 34 21, 40 23, 49 7" fill="none" stroke="#279EFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Blog Blogan Saja</span>
+          </a>
+        </div>
+        <div class="col-lg-4 col-12">
+          <form class="search-box d-flex ms-lg-auto mx-auto" id="searchForm" role="search">
+            <input class="form-control" id="searchInput" type="search" placeholder="cari apa ..." autocomplete="off" />
+            <button class="btn" type="submit" aria-label="Cari"><i class="bi bi-search"></i></button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg main-nav sticky-top" id="mainNav">
+    <div class="container justify-content-center">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav" aria-controls="menuNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse flex-grow-0" id="menuNav">
+        <ul class="navbar-nav text-center">
+<li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Tutorial</a><ul class="dropdown-menu"><li><a class="dropdown-item" href="#post-unggulan">JavaScript</a></li><li><a class="dropdown-item" href="#tutorial">Front End</a></li><li><a class="dropdown-item" href="#tutorial">Database</a></li></ul></li>
+<li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Design</a><ul class="dropdown-menu"><li><a class="dropdown-item" href="#post-unggulan">UI Design</a></li><li><a class="dropdown-item" href="#post-unggulan">UX Design</a></li></ul></li>
+<li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Web Dev</a><ul class="dropdown-menu"><li><a class="dropdown-item" href="#post-unggulan">Bangun Website Yuks</a></li><li><a class="dropdown-item" href="#tutorial">Apa Itu GitHub</a></li></ul></li>
+<li class="nav-item"><a class="nav-link" href="#tutorial">Wordpress/Blog</a></li>
+<li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Games</a><ul class="dropdown-menu"><li><a class="dropdown-item" href="#tutorial">Game Reviews</a></li><li><a class="dropdown-item" href="#tutorial">Game Dev</a></li></ul></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+<section class="section-posts py-4" id="post-unggulan">
+  <div class="container">
+    <h2 class="section-title">Post Unggulan</h2>
+    <div class="row g-3">
+      <div class="col-lg-4"><article class="card post-card h-100 featured-card">
+  <img src="img/g1.jpeg" alt="Java Script" class="card-img-top" onerror="imgFallback(this,'Java Script')" />
+  <div class="card-body d-flex flex-column">
+    <h5 class="card-title">Belajar Pemrograman<br />Java Script</h5>
+    <p class="card-text">Javascript adalah bahasa pemrograman yang wajib kamu pelajari jika ingin mendalami dunia web development. Saat ini javascript tidak hanya digunakan di sisi client (browser) saja. Javascript juga digunakan pada server, console, program desktop, mobile, IoT, game, dan lain-lain.</p>
+    <div class="card-meta mt-auto d-flex justify-content-between align-items-center">
+      <div class="author d-flex align-items-center">
+        <img src="img/laki.jpeg" alt="Feryan Raditya" class="rounded-circle" onerror="imgFallback(this,'Feryan Raditya')" />
+        <div class="ms-2"><span class="name">Feryan Raditya</span><span class="date">24 Agustus 2023</span></div>
+      </div>
+      <a href="#" class="tag-btn" aria-label="Tag"><i class="bi bi-tag"></i></a>
+    </div>
+  </div>
+</article></div>
+      <div class="col-lg-8"><div class="row g-3">
+<div class="col-md-6"><article class="card post-card h-100">
+  <img src="img/g2.jpeg" alt="Apa Itu GitHub" class="card-img-top" onerror="imgFallback(this,'Apa Itu GitHub')" />
+  <div class="card-body d-flex flex-column">
+    <h5 class="card-title">Apa Itu GitHub</h5>
+    <p class="card-text">Saat ini, GitHub menjadi trend dikalangan para developer karena fungsinya yang dapat memudahkan pekerjaan. Kemudahan tersebut menjadi layanan utama dari produk ini.</p>
+    <div class="card-meta mt-auto d-flex justify-content-between align-items-center">
+      <div class="author d-flex align-items-center">
+        <img src="img/cwe.jpeg" alt="Nabilla Risfa" class="rounded-circle" onerror="imgFallback(this,'Nabilla Risfa')" />
+        <div class="ms-2"><span class="name">Nabilla Risfa</span><span class="date">20 Agustus 2023</span></div>
+      </div>
+      <a href="#" class="tag-btn" aria-label="Tag"><i class="bi bi-tag"></i></a>
+    </div>
+  </div>
+</article></div>
+<div class="col-md-6"><article class="card post-card h-100">
+  <img src="img/g3.jpeg" alt="Bangun Website Yuks" class="card-img-top" onerror="imgFallback(this,'Bangun Website Yuks')" />
+  <div class="card-body d-flex flex-column">
+    <h5 class="card-title">Bangun Website Yuks</h5>
+    <p class="card-text">Cara membuat website mungkin menjadi salah satu pertanyaan yang muncul di benak Anda yang ingin berkiprah di dunia online.</p>
+    <div class="card-meta mt-auto d-flex justify-content-between align-items-center">
+      <div class="author d-flex align-items-center">
+        <img src="img/laki.jpeg" alt="M. Togar" class="rounded-circle" onerror="imgFallback(this,'M. Togar')" />
+        <div class="ms-2"><span class="name">M. Togar</span><span class="date">18 Agustus 2023</span></div>
+      </div>
+      <a href="#" class="tag-btn" aria-label="Tag"><i class="bi bi-tag"></i></a>
+    </div>
+  </div>
+</article></div>
+<div class="col-md-6"><article class="card post-card h-100">
+  <img src="img/g4.jpeg" alt="Frontend Itu Mudah" class="card-img-top" onerror="imgFallback(this,'Frontend Itu Mudah')" />
+  <div class="card-body d-flex flex-column">
+    <h5 class="card-title">Frontend Itu Mudah</h5>
+    <p class="card-text">Beberapa tahun terakhir, pekerjaan sebagai front end dan back end developer cukup diminati. Hal ini tidak terlepas dari berkembangnya industri teknologi dan digital.</p>
+    <div class="card-meta mt-auto d-flex justify-content-between align-items-center">
+      <div class="author d-flex align-items-center">
+        <img src="img/laki.jpeg" alt="Ega Andika" class="rounded-circle" onerror="imgFallback(this,'Ega Andika')" />
+        <div class="ms-2"><span class="name">Ega Andika</span><span class="date">18 Agustus 2023</span></div>
+      </div>
+      <a href="#" class="tag-btn" aria-label="Tag"><i class="bi bi-tag"></i></a>
+    </div>
+  </div>
+</article></div>
+<div class="col-md-6"><article class="card post-card h-100">
+  <img src="img/g5.jpeg" alt="Database Terbaik" class="card-img-top" onerror="imgFallback(this,'Database Terbaik')" />
+  <div class="card-body d-flex flex-column">
+    <h5 class="card-title">Database Terbaik</h5>
+    <p class="card-text">Database menjadi hal yang cukup penting dalam pengelolaan project Anda. Akan tetapi, memilih database terbaik sering kali jadi pekerjaan yang tak mudah.</p>
+    <div class="card-meta mt-auto d-flex justify-content-between align-items-center">
+      <div class="author d-flex align-items-center">
+        <img src="img/cwe.jpeg" alt="Lucy Yoppy" class="rounded-circle" onerror="imgFallback(this,'Lucy Yoppy')" />
+        <div class="ms-2"><span class="name">Lucy Yoppy</span><span class="date">12 Agustus 2023</span></div>
+      </div>
+      <a href="#" class="tag-btn" aria-label="Tag"><i class="bi bi-tag"></i></a>
+    </div>
+  </div>
+</article></div>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section-posts py-4" id="tutorial">
+  <div class="container">
+    <h2 class="section-title">Tutorial</h2>
+    <div class="row g-3">
+      <div class="col-lg-4"><article class="card post-card h-100 featured-card">
+  <img src="img/g1.jpeg" alt="Java Script" class="card-img-top" onerror="imgFallback(this,'Java Script')" />
+  <div class="card-body d-flex flex-column">
+    <h5 class="card-title">Belajar Pemrograman<br />Java Script</h5>
+    <p class="card-text">Javascript adalah bahasa pemrograman yang wajib kamu pelajari jika ingin mendalami dunia web development. Saat ini javascript tidak hanya digunakan di sisi client (browser) saja. Javascript juga digunakan pada server, console, program desktop, mobile, IoT, game, dan lain-lain.</p>
+    <div class="card-meta mt-auto d-flex justify-content-between align-items-center">
+      <div class="author d-flex align-items-center">
+        <img src="img/laki.jpeg" alt="Feryan Raditya" class="rounded-circle" onerror="imgFallback(this,'Feryan Raditya')" />
+        <div class="ms-2"><span class="name">Feryan Raditya</span><span class="date">24 Agustus 2023</span></div>
+      </div>
+      <a href="#" class="tag-btn" aria-label="Tag"><i class="bi bi-tag"></i></a>
+    </div>
+  </div>
+</article></div>
+      <div class="col-lg-8"><div class="row g-3">
+<div class="col-md-6"><article class="card post-card h-100">
+  <img src="img/g2.jpeg" alt="Apa Itu GitHub" class="card-img-top" onerror="imgFallback(this,'Apa Itu GitHub')" />
+  <div class="card-body d-flex flex-column">
+    <h5 class="card-title">Apa Itu GitHub</h5>
+    <p class="card-text">Saat ini, GitHub menjadi trend dikalangan para developer karena fungsinya yang dapat memudahkan pekerjaan. Kemudahan tersebut menjadi layanan utama dari produk ini.</p>
+    <div class="card-meta mt-auto d-flex justify-content-between align-items-center">
+      <div class="author d-flex align-items-center">
+        <img src="img/cwe.jpeg" alt="Nabilla Risfa" class="rounded-circle" onerror="imgFallback(this,'Nabilla Risfa')" />
+        <div class="ms-2"><span class="name">Nabilla Risfa</span><span class="date">20 Agustus 2023</span></div>
+      </div>
+      <a href="#" class="tag-btn" aria-label="Tag"><i class="bi bi-tag"></i></a>
+    </div>
+  </div>
+</article></div>
+<div class="col-md-6"><article class="card post-card h-100">
+  <img src="img/g3.jpeg" alt="Bangun Website Yuks" class="card-img-top" onerror="imgFallback(this,'Bangun Website Yuks')" />
+  <div class="card-body d-flex flex-column">
+    <h5 class="card-title">Bangun Website Yuks</h5>
+    <p class="card-text">Cara membuat website mungkin menjadi salah satu pertanyaan yang muncul di benak Anda yang ingin berkiprah di dunia online.</p>
+    <div class="card-meta mt-auto d-flex justify-content-between align-items-center">
+      <div class="author d-flex align-items-center">
+        <img src="img/laki.jpeg" alt="M. Togar" class="rounded-circle" onerror="imgFallback(this,'M. Togar')" />
+        <div class="ms-2"><span class="name">M. Togar</span><span class="date">18 Agustus 2023</span></div>
+      </div>
+      <a href="#" class="tag-btn" aria-label="Tag"><i class="bi bi-tag"></i></a>
+    </div>
+  </div>
+</article></div>
+<div class="col-md-6"><article class="card post-card h-100">
+  <img src="img/g4.jpeg" alt="Frontend Itu Mudah" class="card-img-top" onerror="imgFallback(this,'Frontend Itu Mudah')" />
+  <div class="card-body d-flex flex-column">
+    <h5 class="card-title">Frontend Itu Mudah</h5>
+    <p class="card-text">Beberapa tahun terakhir, pekerjaan sebagai front end dan back end developer cukup diminati. Hal ini tidak terlepas dari berkembangnya industri teknologi dan digital.</p>
+    <div class="card-meta mt-auto d-flex justify-content-between align-items-center">
+      <div class="author d-flex align-items-center">
+        <img src="img/laki.jpeg" alt="Ega Andika" class="rounded-circle" onerror="imgFallback(this,'Ega Andika')" />
+        <div class="ms-2"><span class="name">Ega Andika</span><span class="date">18 Agustus 2023</span></div>
+      </div>
+      <a href="#" class="tag-btn" aria-label="Tag"><i class="bi bi-tag"></i></a>
+    </div>
+  </div>
+</article></div>
+<div class="col-md-6"><article class="card post-card h-100">
+  <img src="img/g5.jpeg" alt="Database Terbaik" class="card-img-top" onerror="imgFallback(this,'Database Terbaik')" />
+  <div class="card-body d-flex flex-column">
+    <h5 class="card-title">Database Terbaik</h5>
+    <p class="card-text">Database menjadi hal yang cukup penting dalam pengelolaan project Anda. Akan tetapi, memilih database terbaik sering kali jadi pekerjaan yang tak mudah.</p>
+    <div class="card-meta mt-auto d-flex justify-content-between align-items-center">
+      <div class="author d-flex align-items-center">
+        <img src="img/cwe.jpeg" alt="Lucy Yoppy" class="rounded-circle" onerror="imgFallback(this,'Lucy Yoppy')" />
+        <div class="ms-2"><span class="name">Lucy Yoppy</span><span class="date">12 Agustus 2023</span></div>
+      </div>
+      <a href="#" class="tag-btn" aria-label="Tag"><i class="bi bi-tag"></i></a>
+    </div>
+  </div>
+</article></div>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+    <div id="noResult" class="container text-center py-5 d-none">
+      <i class="bi bi-emoji-frown"></i>
+      <p class="mt-3">Oops! Artikel yang kamu cari tidak ditemukan.</p>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container py-4 text-center">
+      <p class="brand-footer mb-2">Blog Blogan Saja</p>
+      <div class="social-icons d-flex justify-content-center">
+        <a href="https://x.com/DhuaDhikasyell" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+        <a href="https://youtube.com/@kaaaizenzenn?si=O4LfpJOlvLVtWnhv" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+<a href="https://www.facebook.com/share/1MWc6wV3DV/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+<a href="https://www.instagram.com/andhikasat_juli?avpt=MWJ3eHM3Y3k3cXdrNA==" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+<a href="https://wa.me/6285708120049" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+      </div>
+      <p class="mb-0 mt-3 small">&copy; 2026 Blog Blogan Saja</p>
+    </div>
+  </footer>
+
+  <button id="backToTop" type="button" aria-label="Kembali ke atas"><i class="bi bi-arrow-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
