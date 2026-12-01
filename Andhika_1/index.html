@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Andhika - Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <a href="#beranda" class="logo">ANDHIKA<span>.</span></a>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="#beranda">Beranda</a></li>
+      <li><a href="#tentang">Tentang</a></li>
+      <li><a href="#profil">Profil</a></li>
+      <li class="dropdown" id="dropdown">
+        <a href="#project">Project <span class="arrow">▾</span></a>
+        <ul class="dropdown-menu">
+          <li><a href="#project" data-jump="web">Web Desain</a></li>
+          <li><a href="#project" data-jump="mobile">Mobile App</a></li>
+          <li><a href="#project" data-jump="branding">Branding</a></li>
+        </ul>
+      </li>
+      <li><a href="#kontak">Kontak</a></li>
+    </ul>
+    <a href="https://wa.me/6285708120049" target="_blank" class="btn-wa">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      whatsapp
+    </a>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <header class="hero" id="beranda">
+    <div class="hero-left">
+      <div class="hero-text">
+        <h1>Hai Gaes, Namaku<br>Andhika</h1>
+        <p>Saya Junior Programmer yang sudah berpengalaman selama 2 Tahun</p>
+        <a href="https://wa.me/6285708120049?text=Halo%20Andhika%2C%20saya%20ingin%20begabung!" target="_blank" class="btn-primary">Mari Begabung</a>
+      </div>
+      <div class="stats">
+        <div class="stats-top">
+          <p>Frekuensi &nbsp;Projek 2022</p>
+          <a href="#project" class="btn-light">Lebih Lanjut</a>
+        </div>
+        <ul class="stats-list">
+          <li><span>Web Desain</span><span class="count" data-target="76">0</span></li>
+          <li><span>Mobile App Desain</span><span class="count" data-target="55">0</span></li>
+          <li><span>Branding</span><span class="count" data-target="36">0</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="hero-right">
+      <img src="img/Ujikom_1_img.png" alt="Foto Andhika">
+      <a href="https://wa.me/6285708120049?text=Halo%20Andhika%2C%20ada%20update%20berita%20apa%20hari%20ini%3F" target="_blank" class="btn-update">
+        Update Berita Saya
+        <span class="circle">&#10142;</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- ===== TENTANG ===== -->
+  <section id="tentang" class="section">
+    <h2 class="section-title">Tentang <span>Saya</span></h2>
+    <div class="tentang-grid">
+      <p>Halo! Saya <b>Andhika</b>, seorang Junior Programmer yang menyukai dunia teknologi dan desain. Saya sudah 2 tahun belajar dan mengerjakan berbagai project seperti pembuatan website, desain aplikasi mobile, hingga branding. Bagi saya, coding bukan sekadar menulis kode, tapi seni menciptakan sesuatu yang bermanfaat.</p>
+      <ul class="tentang-list">
+        <li>&#10003; Menguasai HTML, CSS &amp; JavaScript</li>
+        <li>&#10003; Berpengalaman 1 Tahun dalam Programming</li>
+        <li>&#10003; Terbiasa mengerjakan project tim maupun individu</li>
+        <li>&#10003; Siap menerima project dan kolaborasi</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== PROFIL ===== -->
+  <section id="profil" class="section alt">
+    <h2 class="section-title">Profil <span>Saya</span></h2>
+    <div class="profil-grid">
+      <div class="info-card"><span class="icon">&#128100;</span><h3>Nama</h3><p>Andhika</p></div>
+      <div class="info-card"><span class="icon">&#128187;</span><h3>Status</h3><p>Junior Programmer</p></div>
+      <div class="info-card"><span class="icon">&#9200;</span><h3>Pengalaman</h3><p>2 Tahun</p></div>
+      <div class="info-card"><span class="icon">&#128172;</span><h3>Kontak</h3><p>0857-0812-0049</p></div>
+    </div>
+    <div class="skills">
+      <div class="skill"><div class="skill-name"><span>Web Desain</span><span>90%</span></div><div class="skill-bar"><div class="skill-fill" data-width="90%"></div></div></div>
+      <div class="skill"><div class="skill-name"><span>Mobile App Desain</span><span>80%</span></div><div class="skill-bar"><div class="skill-fill" data-width="80%"></div></div></div>
+      <div class="skill"><div class="skill-name"><span>Branding</span><span>70%</span></div><div class="skill-bar"><div class="skill-fill" data-width="70%"></div></div></div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECT ===== -->
+  <section id="project" class="section">
+    <h2 class="section-title">Project <span>Saya</span></h2>
+    <div class="tabs">
+      <button class="tab active" data-filter="all">Semua</button>
+      <button class="tab" data-filter="web">Web Desain</button>
+      <button class="tab" data-filter="mobile">Mobile App</button>
+      <button class="tab" data-filter="branding">Branding</button>
+    </div>
+    <div class="project-grid">
+      <div class="project-card" data-category="web">
+        <div class="thumb g1">&#127760;</div>
+        <span class="badge">Web Desain</span>
+        <h3>Website Sekolah</h3>
+        <p>Website profil sekolah yang modern dan responsif.</p>
+        <a href="https://wa.me/6285708120049?text=Halo%2C%20saya%20ingin%20bertanya%20tentang%20project%20Website%20Sekolah" target="_blank" class="btn-card">Lihat Detail &#10142;</a>
+      </div>
+      <div class="project-card" data-category="web">
+        <div class="thumb g2">&#128722;</div>
+        <span class="badge">Web Desain</span>
+        <h3>Toko Online</h3>
+        <p>Platform jual beli online dengan tampilan menarik.</p>
+        <a href="https://wa.me/6285708120049?text=Halo%2C%20saya%20ingin%20bertanya%20tentang%20project%20Toko%20Online" target="_blank" class="btn-card">Lihat Detail &#10142;</a>
+      </div>
+      <div class="project-card" data-category="mobile">
+        <div class="thumb g3">&#128241;</div>
+        <span class="badge">Mobile App</span>
+        <h3>Aplikasi Kasir</h3>
+        <p>Aplikasi kasir sederhana untuk UMKM.</p>
+        <a href="https://wa.me/6285708120049?text=Halo%2C%20saya%20ingin%20bertanya%20tentang%20project%20Aplikasi%20Kasir" target="_blank" class="btn-card">Lihat Detail &#10142;</a>
+      </div>
+      <div class="project-card" data-category="mobile">
+        <div class="thumb g1">&#127927;</div>
+        <span class="badge">Mobile App</span>
+        <h3>Aplikasi Musik</h3>
+        <p>Desain UI aplikasi streaming musik.</p>
+        <a href="https://wa.me/6285708120049?text=Halo%2C%20saya%20ingin%20bertanya%20tentang%20project%20Aplikasi%20Musik" target="_blank" class="btn-card">Lihat Detail &#10142;</a>
+      </div>
+      <div class="project-card" data-category="branding">
+        <div class="thumb g2">&#127912;</div>
+        <span class="badge">Branding</span>
+        <h3>Logo Kopi Kenangan</h3>
+        <p>Desain logo dan identitas brand kedai kopi.</p>
+        <a href="https://wa.me/6285708120049?text=Halo%2C%20saya%20ingin%20bertanya%20tentang%20project%20Logo%20Kopi%20Kenangan" target="_blank" class="btn-card">Lihat Detail &#10142;</a>
+      </div>
+      <div class="project-card" data-category="branding">
+        <div class="thumb g3">&#128081;</div>
+        <span class="badge">Branding</span>
+        <h3>Packaging Snack</h3>
+        <p>Desain kemasan untuk brand snack lokal.</p>
+        <a href="https://wa.me/6285708120049?text=Halo%2C%20saya%20ingin%20bertanya%20tentang%20project%20Packaging%20Snack" target="_blank" class="btn-card">Lihat Detail &#10142;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== KONTAK ===== -->
+  <section id="kontak" class="section alt">
+    <h2 class="section-title">Hubungi <span>Saya</span></h2>
+    <div class="kontak-grid">
+      <div class="kontak-info">
+        <h3>Yuk, ngobrol langsung!</h3>
+        <p>Ada project menarik? Atau mau begabung bersama saya? Klik tombol di bawah untuk langsung chat WhatsApp.</p>
+        <a href="https://wa.me/6285708120049" target="_blank" class="btn-primary">Chat WhatsApp Sekarang</a>
+      </div>
+      <form id="formWA" class="kontak-form">
+        <label for="nama">Nama Kamu</label>
+        <input type="text" id="nama" name="nama" placeholder="Tulis namamu..." required>
+        <label for="pesan">Pesan</label>
+        <textarea id="pesan" name="pesan" rows="4" placeholder="Tulis pesanmu..." required></textarea>
+        <button type="submit" class="btn-primary">Kirim via WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>&copy; 2025 <b>Andhika</b>. Dibuat dengan HTML, CSS &amp; JavaScript.</p>
+  </footer>
+
+  <script src="/javascript/script.js"></script>
+</body>
+</html>
